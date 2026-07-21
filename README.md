@@ -1,16 +1,12 @@
-# ECOMSHELL V10 Premium Image Edition
+# ECOMSHELL V10 Premium Image Edition — Flat Upload Package
 
-Deploy-ready static website package.
+All website files and all images are in this same root folder so GitHub browser upload will not miss the image folder.
 
-## Deploy
-Upload the complete contents of this folder to Netlify or your GitHub-connected repository root.
+## Upload
+1. Extract this ZIP.
+2. Open the extracted folder.
+3. Select every file inside (HTML, CSS, JS, SVG and WEBP images).
+4. Upload all selected files to the root of your GitHub repository.
+5. Commit changes. Netlify will redeploy automatically.
 
-## Included
-- Premium founder hero image
-- Business Consultancy visual
-- AI Business Solutions visual
-- Branding & Digital Presence visual
-- Image & Legacy Management visual
-- Corporate Training visual
-- E-commerce Growth visual
-- Responsive image layouts and lazy loading
+Do not upload the ZIP itself.
